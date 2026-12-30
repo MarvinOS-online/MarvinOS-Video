@@ -1,0 +1,12 @@
+# CUDA wheels are installed from the PyTorch index by scripts/setup_venv.sh.
+diffusers>=0.43.0
+transformers
+accelerate
+safetensors
+sentencepiece
+protobuf
+pillow
+huggingface_hub
+imageio
+imageio-ffmpeg
+ftfy

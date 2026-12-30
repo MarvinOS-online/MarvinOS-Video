@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=MarvinOS Video
+Comment=Create short videos on this computer
+Exec=@EXEC@
+Icon=marvinos-video
+Terminal=false
+Categories=AudioVideo;Video;
+StartupNotify=true
